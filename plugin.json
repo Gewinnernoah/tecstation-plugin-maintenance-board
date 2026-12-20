@@ -1,0 +1,11 @@
+{
+  "id": "maintenance-board",
+  "name": "Wartung & Garantie",
+  "version": "1.0.0",
+  "description": "Kompakte Übersicht über fällige Wartungen, auslaufende Garantien, Ladebedarf und offene Reparaturen.",
+  "author": "TEC Station",
+  "docs": "https://github.com/Gewinnernoah/tecstation-plugin-maintenance-board#readme",
+  "permission": "inventory.view",
+  "client": "client.js",
+  "repository": "https://github.com/Gewinnernoah/tecstation-plugin-maintenance-board"
+}
